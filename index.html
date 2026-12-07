@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Runestack — Accountable agent issuance</title>
+  <meta name="description" content="Runestack. Accountable agent issuance. A Ravenhelm product. Request early access.">
+  <link rel="stylesheet" href="/assets/site.css">
+  <meta property="og:title" content="Runestack — Accountable agent issuance">
+  <meta property="og:description" content="Durable name. Short-lived proof. Attenuated grant. Policy check. Witness. Expiry.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://runestack.ai/">
+  <meta property="og:site_name" content="Runestack">
+  <link rel="canonical" href="https://runestack.ai/">
+</head>
+<body>
+  <header class="site-header">
+    <div>
+      <a class="wordmark" href="/" aria-label="Runestack home" aria-current="page">RUNESTACK</a>
+      <a class="endorsement" href="https://ravenhelm.ai/">A RAVENHELM PRODUCT</a>
+    </div>
+    <nav aria-label="Primary"><a href="#early-access">Early access</a></nav>
+  </header>
+  <main>
+    <!-- 01 THE PROMISE — copy is the live Runestack band on ravenhelm.ai (Nate's). -->
+    <section class="promise" aria-labelledby="promise-heading">
+      <p class="eyebrow">RUNESTACK <span>/</span> PRODUCTION CHANNEL</p>
+      <h1 id="promise-heading">Accountable agent issuance.</h1>
+      <p class="lede">Durable name. Short-lived proof. Attenuated grant. Policy check. Witness. Expiry. Then, and only then, a projection into whatever consumer asked.</p>
+    </section>
+
+    <!-- 02 THE STATUS — exposed state, no marketing verbs. Rows 1–2 reuse sentences already live on ravenhelm.ai. Row 3 is skeleton. -->
+    <section class="status" aria-labelledby="status-heading">
+      <p class="eyebrow" id="status-heading">STATUS <span>/</span> WHAT RUNS, WHAT IS DESIGNED</p>
+      <dl>
+        <div><dt>RUNS</dt><dd>Building in the open. Core primitives under active development. A public testnet commitment anyone can inspect without Ravenhelm’s cooperation. <a href="https://ravenhelm.ai/record/">The record <span aria-hidden="true">→</span></a></dd></div>
+        <div><dt>DESIGNED</dt><dd>Delegation chains, signed receipts, mutation containment. What the spine proves isn’t yet inspectable by anyone outside the estate.</dd></div>
+        <!-- SKELETON: Nate rewrites this row. -->
+        <div><dt>EARLY ACCESS</dt><dd>A conversation and a look at what runs. Not a download. No date.</dd></div>
+      </dl>
+    </section>
+
+    <!-- 03 REQUEST EARLY ACCESS — the only conversion on this property. -->
+    <section class="early-access" id="early-access" aria-labelledby="early-access-heading">
+      <p class="eyebrow" id="early-access-heading">REQUEST <span>/</span> EARLY ACCESS</p>
+      <form class="intake" action="mailto:inquiries@ravenhelm.co" method="post" enctype="text/plain" aria-label="Request early access">
+        <div class="intake-field">
+          <label for="reply_email">Your email, for the reply</label>
+          <input id="reply_email" name="reply_email" type="email" required autocomplete="email">
+        </div>
+        <div class="intake-field">
+          <label for="first_target">What would you point it at first?</label>
+          <input id="first_target" name="first_target" type="text" required maxlength="500">
+        </div>
+        <div class="intake-field">
+          <label for="organization">Organization (optional)</label>
+          <input id="organization" name="organization" type="text" maxlength="120" autocomplete="organization">
+        </div>
+        <div class="intake-field">
+          <label for="role">Role (optional)</label>
+          <input id="role" name="role" type="text" maxlength="120" autocomplete="organization-title">
+        </div>
+        <div class="intake-actions">
+          <button class="intake-submit" type="submit">Request early access <span aria-hidden="true">→</span></button>
+          <p class="contact-action">Prefer to write directly? <a href="mailto:inquiries@ravenhelm.co?subject=Runestack%20early%20access">inquiries@ravenhelm.co <span aria-hidden="true">→</span></a></p>
+        </div>
+      </form>
+    </section>
+
+    <!-- 04 THE DOORS — identical copy on every property; the host door is rendered but not linked. -->
+    <section class="doors" aria-labelledby="doors-heading">
+      <p class="eyebrow" id="doors-heading">THE DOORS <span>/</span> WRONG ONE?</p>
+      <ul>
+        <!-- SKELETON: door lines are Nate's to rewrite; the four doors and their links are frozen. -->
+        <li><span>NEED HELP NOW</span><p>Consulting and contract work, on the record. <a href="https://ravenhelm.ai/contact/">Begin discovery <span aria-hidden="true">→</span></a></p></li>
+        <li class="here"><span>THE PRODUCT</span><p>Runestack. You are here.</p></li>
+        <li><span>THE PERSON</span><p>Nathan Walker. The professional door. <a href="https://nwalker.cc/">nwalker.cc <span aria-hidden="true">→</span></a></p></li>
+        <li><span>THE COMPANY RECORD</span><p>Ravenhelm, LLC. Structure, portfolio, filings. <a href="https://ravenhelm.co/">ravenhelm.co <span aria-hidden="true">→</span></a></p></li>
+      </ul>
+    </section>
+
+    <!-- 05 THE FOOT — one cadence line. SKELETON until Nate replaces it. -->
+    <section class="foot" aria-labelledby="foot-heading">
+      <p class="eyebrow">CADENCE</p>
+      <h2 id="foot-heading">The grant may attenuate.<br><span>The human does not.</span></h2>
+    </section>
+  </main>
+  <footer><span>RUNESTACK <i>/</i> PRODUCTION CHANNEL</span><span>REVIEWED 2026-09-04</span><a href="https://ravenhelm.ai">RAVENHELM ↗</a><a href="https://nwalker85.substack.com">FIELD NOTES ↗</a></footer>
+  <script>
+    (function () {
+      var INTAKE_ENDPOINT = "https://n8n.ravenhelm.dev/webhook/runestack-ai-early-access-intake";
+      var MAILTO_FALLBACK = "mailto:inquiries@ravenhelm.co";
+      var form = document.querySelector(".intake");
+      if (!form) return;
+
+      function mailtoFallback(fields) {
+        var body = [
+          "Point it at first: " + fields.first_target,
+          "Organization: " + (fields.organization || "—"),
+          "Role: " + (fields.role || "—"),
+          "Reply to: " + fields.reply_email
+        ].join("\n\n");
+        return MAILTO_FALLBACK + "?subject=" + encodeURIComponent("Runestack early access") +
+          "&body=" + encodeURIComponent(body);
+      }
+
+      form.addEventListener("submit", function (evt) {
+        evt.preventDefault();
+        if (!form.reportValidity()) return;
+
+        var submit = form.querySelector(".intake-submit");
+        var fields = {
+          reply_email: (form.reply_email.value || "").trim().toLowerCase(),
+          first_target: (form.first_target.value || "").trim(),
+          organization: (form.organization.value || "").trim(),
+          role: (form.role.value || "").trim(),
+          source_property: "runestack.ai",
+          lane: "early-access"
+        };
+        form.reply_email.value = fields.reply_email;
+        form.first_target.value = fields.first_target;
+
+        if (!fields.reply_email || !fields.first_target) { form.reportValidity(); return; }
+        if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(fields.reply_email)) {
+          form.reply_email.setCustomValidity("Enter a valid email address.");
+          form.reply_email.reportValidity();
+          form.reply_email.setCustomValidity("");
+          return;
+        }
+
+        if (submit) { submit.disabled = true; submit.textContent = "Sending…"; }
+
+        fetch(INTAKE_ENDPOINT, {
+          method: "POST",
+          headers: { "Content-Type": "application/json" },
+          body: JSON.stringify(fields)
+        }).then(function (res) {
+          if (!res.ok) throw new Error("intake endpoint returned " + res.status);
+          return res.json().catch(function () { return {}; });
+        }).then(function (data) {
+          var when = (data && data.received_at) ? data.received_at : new Date().toISOString();
+          var done = document.createElement("p");
+          done.className = "requested";
+          done.textContent = "Requested. On the record.";
+          var small = document.createElement("small");
+          small.textContent = "RECEIVED " + when;
+          done.appendChild(small);
+          form.replaceWith(done);
+        }).catch(function () {
+          if (submit) { submit.disabled = false; submit.textContent = "Request early access →"; }
+          window.location.href = mailtoFallback(fields);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>
